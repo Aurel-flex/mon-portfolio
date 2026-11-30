@@ -1,0 +1,99 @@
+{
+  "title": "Refonte de site web : comment ne pas perdre son référencement pendant la migration",
+  "slug": "refonte-site-web-ne-pas-perdre-referencement-migration",
+  "excerpt": "Une refonte mal préparée peut faire chuter le trafic d'un site de 30 à 50 % en quelques semaines, sans qu'aucune erreur ne soit visible à l'œil nu. Voici les vérifications concrètes à faire avant, pendant et après la migration pour protéger votre référencement.",
+  "body": [
+    {
+      "type": "h2",
+      "text": "Un site plus beau, mais invisible : le scénario qui revient trop souvent"
+    },
+    {
+      "type": "p",
+      "text": "Une refonte de site web part presque toujours d'une bonne intention : moderniser le design, améliorer l'expérience utilisateur, changer de CMS. Et pourtant, plusieurs semaines après la mise en ligne, le même constat revient régulièrement : le trafic a chuté, parfois de moitié, sans qu'aucun visiteur n'ait signalé de bug. Le nouveau site fonctionne, s'affiche correctement, et personne en interne ne comprend pourquoi Google semble l'avoir oublié."
+    },
+    {
+      "type": "p",
+      "text": "La raison est presque toujours la même : le référencement n'a pas été traité comme un sujet de projet à part entière, mais comme une conséquence supposée automatique du nouveau design. Or une refonte change l'adresse des pages, leur structure, parfois leur contenu, et c'est précisément ce que les moteurs de recherche utilisent pour comprendre et classer un site. Sans méthode, la migration efface en quelques clics ce qui a mis des mois, parfois des années, à se construire."
+    },
+    {
+      "type": "h2",
+      "text": "Avant la refonte : l'inventaire que presque personne ne fait"
+    },
+    {
+      "type": "h3",
+      "text": "Cartographier l'intégralité des pages existantes"
+    },
+    {
+      "type": "p",
+      "text": "Avant même de parler de nouvelle maquette, la première étape consiste à lister toutes les URL du site actuel : pages, articles de blog, fiches produit, mentions légales. Un simple export depuis Google Search Console ou un outil de crawl suffit. Cette liste sert de base de référence : c'est elle qui permettra, une fois le nouveau site en ligne, de vérifier qu'aucune page utile n'a disparu sans laisser de trace."
+    },
+    {
+      "type": "h3",
+      "text": "Repérer les pages qui rapportent vraiment du trafic"
+    },
+    {
+      "type": "p",
+      "text": "Toutes les pages ne se valent pas. En croisant cet inventaire avec les données d'audience, on identifie rapidement les quelques pages qui concentrent l'essentiel des visites et des conversions. Ce sont elles qui méritent une attention particulière lors de la refonte : conserver leur contenu structurant, leurs titres, et surtout leur position dans l'arborescence du site, même si le design change complètement autour."
+    },
+    {
+      "type": "h2",
+      "text": "Les redirections 301 : la base technique trop souvent négligée"
+    },
+    {
+      "type": "p",
+      "text": "Quand une page change d'adresse, que ce soit parce que le CMS change ou que l'arborescence est réorganisée, il faut impérativement mettre en place une redirection 301 de l'ancienne URL vers la nouvelle. Cette redirection indique aux moteurs de recherche, mais aussi aux navigateurs des visiteurs qui ont gardé un lien en favori, que la page n'a pas disparu : elle a simplement changé d'adresse. Sans cette redirection, l'ancienne URL renvoie une erreur 404, et tout le travail de référencement accumulé sur cette page repart de zéro."
+    },
+    {
+      "type": "p",
+      "text": "L'erreur classique consiste à rediriger toutes les anciennes pages vers la page d'accueil du nouveau site, par facilité. C'est une fausse solution : les moteurs de recherche considèrent qu'une redirection vers une page sans rapport avec le contenu d'origine n'a presque aucune valeur. Chaque ancienne URL importante doit être associée, une par une, à la nouvelle page qui en reprend le sujet. Ce travail de correspondance, fastidieux, est pourtant ce qui fait la différence entre une refonte qui préserve le trafic et une refonte qui le sacrifie."
+    },
+    {
+      "type": "h2",
+      "text": "Pendant la migration : ce qu'il faut vérifier avant d'ouvrir le nouveau site au public"
+    },
+    {
+      "type": "h3",
+      "text": "Travailler sur un environnement fermé aux moteurs de recherche"
+    },
+    {
+      "type": "p",
+      "text": "Le nouveau site se construit presque toujours sur une adresse de test, souvent une URL temporaire chez l'hébergeur ou un sous-domaine dédié. Cette version de travail doit explicitement interdire son indexation par les moteurs de recherche, via une balise meta robots ou un fichier robots.txt adapté. Sans cette précaution, Google peut indexer la version de test, parfois incomplète, et créer une confusion durable entre deux adresses pour un même contenu."
+    },
+    {
+      "type": "h3",
+      "text": "Reproduire le balisage SEO de base, page par page"
+    },
+    {
+      "type": "p",
+      "text": "Titre de page, meta description, structure des titres Hn, balises canoniques : ces éléments ne se régénèrent pas automatiquement lors d'un changement de CMS ou de thème graphique. Il faut les reporter, page importante par page importante, avant la mise en ligne. C'est un travail peu visible, qui n'apparaît pas sur les maquettes validées en réunion, mais qui conditionne directement la capacité du nouveau site à être compris et classé correctement."
+    },
+    {
+      "type": "h2",
+      "text": "Après la mise en ligne : la phase de surveillance ne doit pas être négligée"
+    },
+    {
+      "type": "h3",
+      "text": "Soumettre le nouveau plan du site sans attendre"
+    },
+    {
+      "type": "p",
+      "text": "Dès que le nouveau site est en ligne, son sitemap XML doit être soumis à Google Search Console, et l'ancien, si son adresse change, doit être signalé comme obsolète. Cette étape accélère la découverte des nouvelles URL par les robots d'indexation, et réduit la période d'incertitude pendant laquelle l'ancien et le nouveau site coexistent dans les résultats de recherche."
+    },
+    {
+      "type": "h3",
+      "text": "Observer les six à huit semaines qui suivent"
+    },
+    {
+      "type": "p",
+      "text": "Une baisse de trafic de quelques jours après une refonte n'a rien d'anormal : les moteurs de recherche ont besoin de temps pour réindexer un site entier. Ce qui doit alerter, c'est une baisse qui se prolonge au-delà de six à huit semaines, ou l'apparition d'erreurs 404 en nombre dans le rapport de couverture de Search Console. Ce rapport, consulté chaque semaine pendant cette période, permet de repérer et corriger rapidement les redirections manquantes, avant qu'elles n'affectent durablement le positionnement du site."
+    },
+    {
+      "type": "h2",
+      "text": "Intégrer le référencement dans le planning, pas après coup"
+    },
+    {
+      "type": "p",
+      "text": "Ce qui distingue une refonte réussie d'une refonte qui coûte des mois de visibilité n'est ni le budget, ni la qualité du design, mais le moment où le référencement entre dans la réflexion. Traité comme une case à cocher la veille de la mise en ligne, il arrive toujours trop tard pour être fait correctement. Intégré dès le cahier des charges, au même titre que l'arborescence ou le choix du CMS, il devient une simple étape du planning, que n'importe quel chef de projet peut piloter et suivre, sans expertise technique poussée. C'est tout l'enjeu d'une gestion de projet agile appliquée à un site web : avancer par petites validations successives, plutôt que de découvrir les problèmes une fois que tout a été basculé d'un coup."
+    }
+  ]
+}
