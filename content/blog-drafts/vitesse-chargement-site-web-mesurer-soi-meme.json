@@ -1,0 +1,87 @@
+{
+  "title": "Vitesse de chargement d'un site web : pourquoi elle compte plus qu'on ne le croit, et comment la mesurer soi-même",
+  "slug": "vitesse-chargement-site-web-mesurer-soi-meme",
+  "excerpt": "Quelques secondes de chargement en trop suffisent à faire fuir une partie des visiteurs et à pénaliser le référencement. Voici comment mesurer la performance de son site en dix minutes, sans compétence technique, et par où commencer pour l'améliorer.",
+  "body": [
+    {
+      "type": "h2",
+      "text": "Pourquoi la vitesse de chargement n'est pas un détail technique"
+    },
+    {
+      "type": "p",
+      "text": "Dans beaucoup de PME, écoles et associations, la vitesse de chargement d'un site est perçue comme un sujet réservé aux développeurs, loin derrière le design ou le contenu dans la liste des priorités. C'est pourtant l'un des facteurs qui pèsent le plus sur les résultats concrets d'un site : un visiteur qui attend plus de trois secondes avant de voir une page s'afficher a une probabilité nettement plus élevée de repartir avant même d'avoir lu quoi que ce soit, surtout sur mobile. Ce phénomène touche tous les secteurs : une page d'inscription à une formation, un formulaire de devis ou une fiche produit qui met du temps à s'afficher perd des prospects avant même d'avoir eu l'occasion de les convaincre."
+    },
+    {
+      "type": "p",
+      "text": "Le second effet, moins visible mais tout aussi important, concerne le référencement naturel. Google utilise depuis plusieurs années des indicateurs de performance, les Core Web Vitals, comme facteur de classement dans ses résultats de recherche. Un site lent n'est pas seulement désagréable à utiliser : il est aussi structurellement désavantagé face à des concurrents plus rapides, à contenu équivalent."
+    },
+    {
+      "type": "h2",
+      "text": "Ce que Google mesure réellement : les Core Web Vitals en langage simple"
+    },
+    {
+      "type": "p",
+      "text": "Ces indicateurs ont des noms techniques qui n'aident pas à les comprendre, mais les notions derrière sont simples et parlantes une fois traduites."
+    },
+    {
+      "type": "h3",
+      "text": "LCP : le temps d'affichage du contenu principal"
+    },
+    {
+      "type": "p",
+      "text": "Le LCP (Largest Contentful Paint) mesure le temps nécessaire pour que l'élément le plus visible de la page, souvent une image d'en-tête ou un titre, apparaisse à l'écran. Google considère qu'en dessous de 2,5 secondes, l'expérience est bonne ; au-delà de 4 secondes, elle est jugée mauvaise. C'est l'indicateur le plus parlant pour un visiteur, car il correspond exactement à son ressenti : « est-ce que la page a l'air de charger vite ? »"
+    },
+    {
+      "type": "h3",
+      "text": "INP : la réactivité aux interactions"
+    },
+    {
+      "type": "p",
+      "text": "L'INP (Interaction to Next Paint) mesure le délai entre un clic, un appui sur un bouton ou la saisie dans un champ, et la réaction visible de la page. Un site qui met une seconde à réagir à un clic sur le bouton d'envoi d'un formulaire donne l'impression d'être bloqué, même s'il a fini par charger normalement. C'est souvent le symptôme d'un site alourdi par trop de scripts qui s'exécutent en même temps."
+    },
+    {
+      "type": "h3",
+      "text": "CLS : la stabilité visuelle"
+    },
+    {
+      "type": "p",
+      "text": "Le CLS (Cumulative Layout Shift) mesure les décalages visuels inattendus pendant le chargement : un bouton qui se déplace au moment où l'utilisateur allait cliquer dessus, parce qu'une image ou une bannière publicitaire vient de se charger juste au-dessus. Ce défaut est fréquent sur les sites qui n'ont pas réservé d'espace fixe pour leurs images avant qu'elles ne se chargent."
+    },
+    {
+      "type": "h2",
+      "text": "Mesurer la performance de son site en dix minutes, sans compétence technique"
+    },
+    {
+      "type": "p",
+      "text": "Pas besoin d'outil payant ni de compte développeur pour obtenir ces chiffres. L'outil gratuit PageSpeed Insights de Google (pagespeed.web.dev) suffit : il suffit d'y coller l'adresse d'une page, de lancer l'analyse, et d'attendre quelques secondes. Le rapport distingue les données de terrain, issues de vrais visiteurs du site sur les derniers mois quand elles sont disponibles, et les données de laboratoire, issues d'un test ponctuel. Les premières sont les plus fiables pour juger de l'expérience réelle ; les secondes sont utiles pour tester une page tout juste mise en ligne."
+    },
+    {
+      "type": "p",
+      "text": "Il est utile de tester au moins trois pages représentatives : la page d'accueil, une page de contenu ou de formation typique, et une page contenant un formulaire. Chaque type de page a ses propres points faibles, et une page d'accueil rapide ne garantit pas qu'une page avec un formulaire complexe le soit également. Le rapport liste aussi, en bas de page, les causes probables du ralentissement détecté, classées par impact estimé : c'est la section la plus utile pour un responsable non technique qui veut savoir par où commencer."
+    },
+    {
+      "type": "h2",
+      "text": "Les causes les plus fréquentes de lenteur sur un site vitrine"
+    },
+    {
+      "type": "p",
+      "text": "Sur la grande majorité des sites de PME, écoles et associations, les mêmes causes reviennent. Les images non compressées ou non redimensionnées à la bonne taille arrivent en tête : une photo de plusieurs mégaoctets, prise directement avec un smartphone et mise en ligne sans traitement, peut à elle seule faire doubler le temps de chargement d'une page. Viennent ensuite les scripts tiers accumulés au fil du temps : outil de prise de rendez-vous, chat en direct, pixels de réseaux sociaux, widget d'avis clients. Chacun pris isolément semble anodin, mais leur empilement finit par alourdir sérieusement une page, en particulier sur mobile."
+    },
+    {
+      "type": "p",
+      "text": "Sur les sites WordPress, l'accumulation d'extensions joue un rôle comparable : chaque plugin ajoute potentiellement ses propres fichiers à charger, même sur des pages où il ne sert à rien. Enfin, le choix de l'hébergement n'est pas neutre : un hébergement mutualisé bas de gamme, partagé avec des centaines d'autres sites, répond nécessairement plus lentement qu'une offre dimensionnée pour le trafic réel du site."
+    },
+    {
+      "type": "h2",
+      "text": "Par où commencer, selon le temps et le budget disponibles"
+    },
+    {
+      "type": "p",
+      "text": "Sans toucher au code, deux actions apportent souvent le gain le plus visible rapidement. La première consiste à redemander à son prestataire ou à vérifier soi-même que les images mises en ligne sont compressées et redimensionnées à la taille d'affichage réelle, pas à la taille d'origine de l'appareil photo. La seconde consiste à faire l'inventaire des scripts tiers installés au fil des années et à retirer ceux qui ne sont plus réellement utilisés : un ancien outil de sondage jamais désinstallé continue de charger ses fichiers sur chaque page, pour rien."
+    },
+    {
+      "type": "p",
+      "text": "Pour aller plus loin, la mise en cache des pages et le choix d'un hébergement plus performant demandent généralement l'intervention d'un développeur ou d'un prestataire technique, mais représentent un investissement limité au regard du gain obtenu, en particulier si le site reçoit un trafic régulier ou héberge un tunnel d'inscription ou d'achat. Dans tous les cas, la bonne pratique consiste à refaire un test PageSpeed Insights après chaque modification importante du site, et à le garder en tête comme un indicateur de suivi au même titre que le nombre de visiteurs : la performance d'un site se dégrade naturellement avec le temps, à mesure que du contenu et des outils s'y ajoutent, et mérite d'être revérifiée au moins une fois par an."
+    }
+  ]
+}
